@@ -15,6 +15,6 @@ const harsh = {
 ```
 
 **Interests:**
-- Building full-stack apps with **Next.js, React, Node.js, MongoDB, and PostgreSQL**
+- Building full-stack apps with **Bun, ElysiaJS, React, Node.js, MongoDB, and PostgreSQL**
 - Always growing and learning
 - F1 fan (MV3)
