@@ -7,7 +7,7 @@ const harsh = {
   role: "Full-Stack Developer",
   education: "B.Tech CSE @ VIT Bhopal (CGPA 8.68)",
   location: "Bhopal, Madhya Pradesh, India 🇮🇳",
-  currentlyBuilding: "CollabSphere: real-time collaborative workspace",
+  currentlyBuilding: "RateLimiter: Microservice",
   focus: ["Next.js", "TypeScript", "System Design", "Auth & RBAC"],
   problemSolving: "250+ DSA problems | LeetCode 1488 | GFG 1593",
   lookingFor: ["Full-Stack Developer", "Software Engineer Intern"],
