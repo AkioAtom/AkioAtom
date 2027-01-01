@@ -5,7 +5,7 @@ I am [HarshK](https://akioatom.vercel.app), a **FULL-STACK SOFTWARE ENGINEER** f
 ```ts
 const harsh = {
   role: "Full-Stack Developer",
-  education: "B.Tech CSE @ VIT Bhopal (CGPA 8.62)",
+  education: "B.Tech CSE @ VIT Bhopal (CGPA 8.68)",
   location: "Bhopal, Madhya Pradesh, India 🇮🇳",
   currentlyBuilding: "CollabSphere: real-time collaborative workspace",
   focus: ["Next.js", "TypeScript", "System Design", "Auth & RBAC"],
